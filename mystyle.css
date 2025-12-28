@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, sans-serif;
+    line-height: 1.6;
+    color: #efeaea;
+    background-color: #dfefe0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    background: #cff0d0;
+    padding: 1rem;
+}
+
+nav li {
+    margin-right: 2rem;
+}
+
+nav a {
+    color: rgb(20, 19, 19);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background: #80dc87;
+}
+
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.welcome {
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.welcome h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #334e33;
+    color: white;
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+}
+
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project-card {
+    border: 1px solid #25ae80;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background-color: #6aa888;
+}
+
+.skills-list {
+    display: flex;
+    flex: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.skill {
+    background: #6aa888;
+    padding: 1rem;
+    border-radius: 20px;
+    border: 2px solid #6aa888;
+}
+
+.contact form {
+    max-width: 500px;
+    margin-top: 2rem;
+}
+
+.contact input, .contact textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #68b383;
+    border-radius: 4px;
+    background-color: #bfd9c9;
+}
+
+.contact button {
+    background: #337f44;
+    color: white;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+h1 {
+    margin-bottom: 1rem;
+    color: #3d5240;
+}
+
+h2 {
+    margin: 2rem 0 1rem 0;
+    color: #344b2f;
+}
+
+h3{
+    color: #111111;
+}
+
+p{
+    color: black;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: #bce0ca;
+}
+
+th, td {
+    border: 1px solid #48d395;
+    padding: 0.8rem;
+    text-align: left;
+    color: #111111;
+}
+
+th {
+    background-color: #509370;
+    font-weight: bold;
+}
+
+.profile-section {
+    display: flex;
+    gap: 4 rem;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.profile-photo {
+    text-align: left;
+}
+
+.profile-photo img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #7cac86;
+    object-fit: cover;
+    background-color: #111111;
+}
+
+.profile-photo p {
+    margin-top: 0.9rem;
+    font-size: 0.9rem;
+    color: #171616;
+}
+
+.profile-info{
+    margin-left: 25px;
+}
+
+.profile-info {
+    flex: 2;
+}
